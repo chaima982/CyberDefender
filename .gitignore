@@ -5,3 +5,8 @@ __pycache__/
 *.log
 dist/
 build/
+# ML models
+*.pkl
+projet_IA/model/
+projet_IA/env/
+
