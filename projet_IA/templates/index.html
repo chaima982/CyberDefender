@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NIDS - Attack Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🛡️ Network Intrusion Detection System</h1>
+    <p>UNSW-NB15 – Attack Type Classification</p>
+
+    <form id="attackForm">
+        <input type="number" step="any" id="dur" placeholder="Connection Duration" required>
+        <input type="number" step="any" id="sbytes" placeholder="Source Bytes" required>
+        <input type="number" step="any" id="dbytes" placeholder="Destination Bytes" required>
+        <input type="number" step="any" id="sttl" placeholder="Source TTL" required>
+        <input type="number" step="any" id="dttl" placeholder="Destination TTL" required>
+
+        <button type="submit">🔍 Analyze Traffic</button>
+    </form>
+
+    <div class="result" id="result" style="display:none;"></div>
+</div>
+
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
